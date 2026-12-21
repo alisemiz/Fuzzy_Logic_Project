@@ -1,0 +1,4 @@
+image_file,source_relative_path,test_position,dataset_index,true_label,true_class,ANFIS_raw,ANFIS_cls,ANFIS-GA_raw,ANFIS-GA_cls
+images/DB1_label1_testpos0488.png,NORMAL/NORMAL.png,488,1626,1,Normal,2.9179177695803205,3,2.6779219778686016,3
+images/DB1_label2_testpos1029.png,PNEUMONIA/PNEUMONIA_1003.png,1029,3434,2,Pnomoni,2.0434450389137306,2,1.9543413869330966,2
+images/DB1_label3_testpos0000.png,COVID/COVID_10.png,0,1,3,COVID-19,3.070711906649658,3,3.0568206428498392,3

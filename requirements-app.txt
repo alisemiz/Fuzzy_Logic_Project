@@ -1,0 +1,9 @@
+# Optional dependencies for running the Streamlit application on Windows.
+# Keep the research/test environment in requirements.txt free of TensorFlow.
+numpy>=1.26,<2.2
+altair>=5,<7
+pandas>=2.2
+Pillow>=10.0
+torch>=2.2
+streamlit>=1.67,<2
+tensorflow>=2.15,<2.22

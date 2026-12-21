@@ -1,0 +1,52 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+/.venv/
+/.venv-app/
+/.codex_tmp/
+
+# Runtime output and large caches
+/results/
+/results_*/
+/results_synthetic_backup/
+/features/
+/_ga_paper_pages/
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+kaggle.json
+kaggle (1).json
+*credentials*.json
+*.pem
+*.p12
+*.key
+/.streamlit/secrets.toml
+
+# Final app assets live in models/ and assets/. Root ZIPs are handoff archives.
+/*.zip
+/*.docx
+/build_project_history_doc.py
+/codex_gorev_dosyasi.md
+/A2_RANDOM_GA_DIAGNOSTIC_README.md
+/FLOAT64_*.md
+/GA_*.md
+/INFERENCE_BUNDLE_README.md
+
+# Fetch original Kaggle images locally; only provenance metadata goes to GitHub.
+/demo_samples/**/*.png
+/demo_samples/**/*.jpg
+/demo_samples/**/*.jpeg
+/demo_samples/**/*.zip
+/demo_samples/**/expected_logits.npz
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.part

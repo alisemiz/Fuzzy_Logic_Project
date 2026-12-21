@@ -1,0 +1,11 @@
+﻿sira,dosya,veri_kumesi,gercek_sinif_kodu,gercek_sinif,test_sirasi,veri_indeksi,kaynak_dosyasi,anfis_tahmin_kodu,anfis_ga_tahmin_kodu,yerel_uygulama_eslesti,sha256
+1,DB1/01_DB1_Normal_test0488.png,DB1,1,Normal,488,1626,NORMAL/NORMAL.png,3,3,evet,6fae21eaafbf0c3d7ec141b451984681f15cf489c5f826d857c855e4ac3880e0
+2,DB1/02_DB1_Normal_test0489.png,DB1,1,Normal,489,1629,NORMAL/NORMAL_1000.png,1,1,evet,60515d39b4fbd10d86fc6b27999e412a8cc6d1666ac9a49ed15cd2343b92f8ad
+3,DB1/03_DB1_Pnomoni_test1029.png,DB1,2,Pnömoni,1029,3434,PNEUMONIA/PNEUMONIA_1003.png,2,2,evet,db8c65e7b3c3d3130dbd42063ec055404c90da6c298e5271d664e832c41dd624
+4,DB1/04_DB1_Pnomoni_test1030.png,DB1,2,Pnömoni,1030,3435,PNEUMONIA/PNEUMONIA_1004.png,2,2,evet,9977d42bb479bc530f8cabc5c3070301806fc5589b5f7c2d61a0fc3068d8a966
+5,DB1/05_DB1_COVID19_test0000.png,DB1,3,COVID-19,0,1,COVID/COVID_10.png,3,3,evet,8693ed6d7de1b7f54159a074fc10e6494559e84b9d3d58243f6418fe0967d95f
+6,DB2/06_DB2_TumorYok_test0000.jpg,DB2,0,Tümör yok,0,0,Brain Tumor/Brain Tumor/Image1.jpg,0,0,evet,2ae2cff15953053c17726a7be640b3c2c1eaed8fe4d953ac47df3f7dbd82eb63
+7,DB2/07_DB2_TumorYok_test0001.jpg,DB2,0,Tümör yok,1,5,Brain Tumor/Brain Tumor/Image6.jpg,0,0,evet,1ef4344ccfd3617fc2c18801339d0a18c99000251d65e645311b7de9780ff55f
+8,DB2/08_DB2_TumorVar_test0003.jpg,DB2,1,Tümör var,3,15,Brain Tumor/Brain Tumor/Image16.jpg,1,1,evet,b083161bfaf4d3d82dde5096e1c5aa38b180fde319ab1e73666d616bc9346b8c
+9,DB2/09_DB2_TumorVar_test0004.jpg,DB2,1,Tümör var,4,16,Brain Tumor/Brain Tumor/Image17.jpg,1,1,evet,a1411070b48e0ee29a7707e01618192db2e0dddc421d0a082afa9f42ac57c7ef
+10,DB2/10_DB2_TumorVar_test0006.jpg,DB2,1,Tümör var,6,25,Brain Tumor/Brain Tumor/Image26.jpg,1,1,evet,8492de866adc8fd0a471b02f2fdcb71a9ad079198c2a2b2f38aaeb47e6baa125

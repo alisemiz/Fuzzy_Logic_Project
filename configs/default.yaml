@@ -1,0 +1,38 @@
+# Reference configuration. The final Colab notebook constructs ExperimentConfig
+# explicitly; results/config.json in the final archive is the measured run record.
+seeds: [0, 1, 2, 3, 4]
+test_size: 0.30
+normalization: zscore_train_only
+anfis:
+  epochs: 1000
+  learning_rate: 0.01
+  ridge: 0.000001
+fcm:
+  m: 2.0
+  error: 0.00001
+  maxiter: 100
+woa:
+  population_size: 20
+  max_iter: 100
+  knn_k: 5
+  error_weight: 0.99
+  feature_ratio_weight: 0.01
+  selected_features:
+    DB1: 143
+    DB2: 96
+  binary_projection: top-k
+  inner_validation_size: 0.20
+ga:
+  nPop: 25
+  maxit: 1000
+  pc: 0.4
+  pm: 0.7
+  mu: 0.1
+  beta: 8
+  gamma: 0.7  # Recorded from the paper table; unused with single-point crossover.
+  init: anfis
+  initialization: fcm_lse
+  operator_mode: paper_single_point
+  mutation_target: crossover_offspring
+  chunk_size: 8
+

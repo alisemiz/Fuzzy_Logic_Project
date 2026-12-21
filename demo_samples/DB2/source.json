@@ -1,0 +1,8 @@
+{
+  "dataset": "DB2",
+  "seed": 0,
+  "selection": "first held-out test position per class",
+  "dataset_slug": "jakeshbohaju/brain-tumor",
+  "reference_sha256": "e0a1e6f1f92299b5c0292e264f4cb2e26a19734ee1b68f65b60daaf33bb4411a",
+  "model_bundle_sha256": "632b39803ec086d48f6147e5e1383d046b420593b7ec05d79f7b96afe46e3f17"
+}
